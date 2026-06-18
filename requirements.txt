@@ -1,0 +1,6 @@
+pdfplumber
+pandas
+openpyxl
+Pillow
+pytesseract
+pdf2image
